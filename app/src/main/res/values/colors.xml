@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pozadina">#362449</color>
+    <color name="navbar">#301843</color>
+    <color name="ljubicasta1">#3d1b3f</color>
+    <color name="ljubicasta2">#984cad</color>
+    <color name="plava1">#04143c</color>
+    <color name="plava2">#2e276a</color>
+    <color name="bez">#97979d</color>
+    <color name="crvena">#5b1936</color>
+    <color name="roze">#c373a8</color>
+    <!--ikonica boje-->
+    <color name="plava_sa_ikonice">#1ca3b8</color>
+    <color name="crvena_sa_ikonice">#a51d32</color>
+    <color name="bordo_sa_ikonice">#6b0e28</color>
+    <color name="zuta_sa_ikonice">#f0ae24</color>
+    <color name="bez_sa_ikonice">#cdba9c</color>
+    <color name="sivoplava_sa_ikonice">#2d3f4e</color>
+
+
+    <color name="orange_red">#FF3300</color>
+    <color name="background_blue">#0D051B</color>
+    <color name="navbar_blue">#191f35</color>
+    <color name="ikonice_navbar">#73c5e8</color>
+    <color name="pozadina1">#15132d</color>
+    <color name="activity_purple">#933FFF</color>1BD417
+    <color name="accept_green">#1BD417</color>
+    <color name="decline_red">#EB2F2F</color>
+    <color name="marker_orange">#FF5722</color>
+    <color name="marker_blue">#1B2FE0</color>
+    <color name="marker_pink">#DF18AE</color>
+    <color name="task_green">#1E630B</color>
+
+    <!-- ubacila iz drugog projekta da ne mislim -->
+    <color name="colorPrimary">#FF9800</color>
+    <color name="colorPrimaryDark">#E65100</color>
+    <color name="colorAccent">#2E7D32</color>
+    <color name="colorTitle">#ffffff</color>
+    <color name="colorLightGray">#ececec</color>
+    <color name="colorGray">#dedede</color>
+    <color name="colorDarkGray">#b4b4b4</color>
+    <color name="colorDarkestGray">#636262</color>
+    <color name="colorBlue">#2962FF</color>
+    <color name="background_gradient_start">#000000</color>
+    <color name="background_gradient_end">#DDDDDD</color>
+    <color name="fastlane_background">#0096a6</color>
+    <color name="search_opaque">#ffaa3f</color>
+    <color name="selected_background">#ffaa3f</color>
+    <color name="default_background">#3d3d3d</color>
+
+    <color name="dugme_ljubicasta">#6750a4</color>
+</resources>

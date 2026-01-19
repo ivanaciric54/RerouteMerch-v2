@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/message_recieved_left"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/message_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/message_received"
+        android:textColor="@android:color/white"
+        android:padding="12dp"
+        android:text="Received message"
+        android:maxWidth="260dp"
+        android:layout_margin="6dp"
+        android:textSize="16sp"
+        android:gravity="start"
+        android:layout_alignParentStart="true"
+        />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

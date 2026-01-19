@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item android:title="Home"
+        android:icon="@drawable/baseline_home_24"
+        android:id="@+id/homeFragment"
+        app:itemIconTint="@color/ikonice_navbar"/>
+    <item android:title="Profile"
+        android:icon="@drawable/baseline_account_circle_24"
+        android:id="@+id/profileFragment"/>
+    <item android:title="Chat"
+        android:icon="@drawable/baseline_chat_24"
+        android:id="@+id/chatFragment"/>
+    <item android:title="Settings"
+        android:icon="@drawable/baseline_miscellaneous_services_24"
+        android:id="@+id/settingsFragment"/>
+</menu>

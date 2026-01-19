@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "222725675559",
+    "project_id": "reroutemerch-49b5a",
+    "storage_bucket": "reroutemerch-49b5a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:222725675559:android:5b627584fa9f4c67cd8c02",
+        "android_client_info": {
+          "package_name": "elfak.diplomski.reroutemerch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgxnTUl4XRrpeQAPNW7S6X3uC-AKTnEts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

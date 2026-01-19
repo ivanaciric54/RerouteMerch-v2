@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/filter_criteria_rating"
+        android:title="Rating" />
+
+    <item
+        android:id="@+id/filter_criteria_friends"
+        android:title="Friends first" />
+
+</menu>

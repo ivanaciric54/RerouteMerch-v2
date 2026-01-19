@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/profile"
+    tools:context=".ProfileFragment">
+
+    <!-- TODO: Update blank fragment layout -->
+    <!--  MAIN LAYOUT START scroll-->
+    <LinearLayout
+        android:background="@color/background_blue"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:id="@+id/profile_header"
+            android:paddingVertical="10dp"
+            android:paddingHorizontal="10dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="25dp">
+
+            <LinearLayout
+                android:id="@+id/profile_photo_layout"
+                android:layout_width="120dp"
+                android:layout_height="160dp"
+                android:gravity="center"
+                android:padding="0dp">
+
+                <ImageView
+                    android:id="@+id/profile_photo"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:layout_margin="0dp"
+                    android:background="@android:color/transparent"
+                    android:src="@drawable/baseline_account_circle_24" />
+            </LinearLayout>
+
+            <!--podaci o profilu-->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="160dp"
+                android:layout_weight="1"
+                android:paddingTop="15dp"
+                android:paddingLeft="15dp"
+                android:gravity="left"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/profile_name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/username_unknown"
+                    android:textColor="@color/white" />
+
+                <TextView
+                    android:id="@+id/profile_country"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/country_unknown"
+                    android:textColor="@color/white" />
+
+                <TextView
+                    android:id="@+id/profile_city"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/city_unknown"
+                    android:textColor="@color/white" />
+
+                <TextView
+                    android:id="@+id/profile_rating"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/rating_unknown"
+                    android:textColor="@color/white" />
+
+            </LinearLayout>
+
+            <ImageView
+                android:id="@+id/profile_ProfileEdit"
+                android:layout_width="wrap_content"
+                android:layout_height="@dimen/iv_dim_small"
+                android:layout_weight="0"
+                android:src="@drawable/baseline_miscellaneous_services_24"
+                />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/profile_Dispay"
+            android:layout_marginBottom="10dp"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/profile_wishlist"
+                style="@style/profile_option_item_selected"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@color/plava_sa_ikonice"
+                android:textColor="@color/background_blue"
+                android:text="Wishlist" />
+
+
+            <TextView
+                android:id="@+id/profile_jobs"
+                style="@style/profile_option_item"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@color/plava_sa_ikonice"
+                android:textColor="@color/background_blue"
+                android:text="Jobs" />
+
+            <TextView
+                android:id="@+id/profile_friends"
+                android:layout_weight="1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Friends"
+                android:background="@color/plava_sa_ikonice"
+                android:textColor="@color/background_blue"
+                style="@style/profile_option_item" />
+
+        </LinearLayout>
+
+        <!--packages-->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:id="@+id/packageList_layout_all"
+            android:visibility="gone">
+            <TextView
+                android:id="@+id/package_list_textview"
+                style="@style/profile_option_item"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:background="@color/plava_sa_ikonice"
+                android:textColor="@color/background_blue"
+                android:text="@string/package_list"
+                android:gravity="left"
+                android:padding="10dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/profile_packageList_recyclerview"
+                android:orientation="vertical"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                android:visibility="gone"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="2dp"
+                android:background="@color/navbar_blue"
+                android:visibility="gone"
+                android:id="@+id/profile_Package_underline"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:id="@+id/profile_scroll_layout">
+
+            <LinearLayout
+                android:id="@+id/profile_add_wishlist_item_card"
+                android:layout_height="wrap_content"
+                android:layout_width="match_parent"
+                android:orientation="horizontal"
+                android:visibility="gone"
+                tools:viewBindingIgnore="true"
+                android:background="@color/navbar_blue"
+                android:layout_margin="10dp">
+
+                <ImageView
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_margin="5dp"
+                    android:src="@drawable/baseline_add_24"/>
+
+                <TextView
+                    android:id="@+id/add_wishlist_item"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:paddingVertical="8dp"
+                    android:text="@string/add_wishlist_item"
+                    android:textColor="@android:color/white"
+                    android:paddingLeft="25dp"
+                    android:gravity="center_vertical" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="2dp"
+                    android:background="@color/navbar_blue"
+                    android:visibility="visible"
+                    android:id="@+id/profile_add_wishlist_item_underline"/>
+
+            </LinearLayout>
+
+            <!--pending friends-->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:id="@+id/profile_PendingFriendList_layout_all"
+                android:visibility="gone">
+                <TextView
+                    android:id="@+id/profile_PendingFriendList"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:paddingVertical="8dp"
+                    android:text="@string/pending_friend_request"
+                    android:textColor="@android:color/white"
+                    android:paddingLeft="25dp"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/profile_PendingFriendList_layout"
+                    android:orientation="vertical"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                    android:visibility="gone"/>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="2dp"
+                    android:background="@color/navbar_blue"
+                    android:visibility="visible"
+                    android:id="@+id/profile_PendingFriendList_underline"/>
+            </LinearLayout>
+
+            <!--pending jobs-->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:id="@+id/profile_PendingJobRequest_layout_all"
+                android:visibility="gone">
+                <TextView
+                    android:id="@+id/profile_PendingJobRequest"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:paddingVertical="8dp"
+                    android:text="@string/pending_job_request"
+                    android:textColor="@android:color/white"
+                    android:paddingLeft="25dp"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/profile_PendingJobRequestList_layout"
+                    android:orientation="vertical"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                    android:visibility="gone"/>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="2dp"
+                    android:background="@color/navbar_blue"
+                    android:visibility="visible"
+                    android:id="@+id/profile_PendingJobRequest_underline"/>
+            </LinearLayout>
+
+            <!--pending packages-->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:id="@+id/profile_PendingPackageRequest_layout_all"
+                android:visibility="gone">
+                <TextView
+                    android:id="@+id/profile_PendingPackageRequest"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:paddingVertical="8dp"
+                    android:text="@string/pending_package_request"
+                    android:textColor="@android:color/white"
+                    android:paddingLeft="25dp"/>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/profile_PendingPackageRequestList_layout"
+                    android:orientation="vertical"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                    android:visibility="gone"/>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="2dp"
+                    android:background="@color/navbar_blue"
+                    android:visibility="gone"
+                    android:id="@+id/profile_PendingPackageRequest_underline"/>
+            </LinearLayout>
+
+
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:id="@+id/profile_TabList_layout"
+                android:orientation="vertical"/>
+
+
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</FrameLayout>

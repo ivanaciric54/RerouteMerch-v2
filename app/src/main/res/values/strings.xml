@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">RerouteMerch</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="welcome_to_app">Welcome to RerouteMerch!</string>
+
+    <string name="create_track">Make this run part of a new Track</string>
+    <string name="cancel_create_track">Don\'t create new Track</string>
+    <string name="type_asphalt">Asphalt</string>
+    <string name="type_gravel">Gravel</string>
+    <string name="type_other">Other</string>
+    <string name="last_message">last message</string>
+    <string name="last_message_date">Date</string>
+
+    <string name="email_unknown">email: /</string>
+    <string name="pasword_unknown">password: /</string>
+    <string name="username_unknown">name: /</string>
+    <string name="country_unknown">Country: /</string>
+    <string name="city_unknown">City: /</string>
+    <string name="rating_unknown">Rating: /</string>
+    <string name="pending_job_request">Pending job requests→</string>
+    <string name="pending_job_request_loaded">Pending job requests↓</string>
+    <string name="pending_friend_request">Pending friend requests→</string>
+    <string name="pending_friend_request_loaded">Pending friend requests↓</string>
+    <string name="pending_package_request">Pending package requests→</string>
+    <string name="pending_package_request_loaded">Pending package requests↓</string>
+    <string name="package_list">Packages waiting delivery→</string>
+    <string name="package_list_loaded">Packages waiting delivery↓</string>
+    <string name="friend_list">Friend list></string>
+    <string name="country">Country</string>
+    <string name="name_surname">Name Surname</string>
+    <string name="name">Name</string>
+    <string name="surname">Surname</string>
+    <string name="email">Email: </string>
+    <string name="password">password: </string>
+    <string name="wishlist_from">From: </string>
+    <string name="wishlist_to">To: </string>
+    <string name="wishlist_date">Date: </string>
+    <string name="wishlist_item">Item: </string>
+    <string name="add_wishlist_item">Add to wishlist </string>
+    <string name="wishlist_new_url">URL: </string>
+    <string name="wishlist_new_tags">Tags: </string>
+    <string name="hashtag">#</string>
+    <string name="choose_country">Choose country</string>
+    <string name="choose_city">Choose city</string>
+    <string name="Description">Description:</string>
+    <string name="Title">Title:</string>
+    <string name="wishlist_status">"Status: "</string>
+    <string name="home_filer_hidden">Filter→</string>
+    <string name="home_filer_shown">Filter↓</string>
+    <string name="choose_approximate_end_date">Choose approximate end date</string>
+    <string name="choose_approximate_start_date">Choose approximate start date</string>
+    <string name="choose_filter_criteria">Choose filter priority:</string>
+
+</resources>

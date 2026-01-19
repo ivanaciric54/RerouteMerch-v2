@@ -1,0 +1,247 @@
+[
+  {
+    "code": "RS",
+    "name": "Serbia",
+    "cities": [
+      { "id": "ni", "name": "Niš", "lat": 43.3209, "lng": 21.8958 },
+      { "id": "bg", "name": "Belgrade", "lat": 44.7866, "lng": 20.4489 },
+      { "id": "ns", "name": "Novi Sad", "lat": 45.2671, "lng": 19.8335 },
+      { "id": "vr", "name": "Vranje", "lat": 42.5514, "lng": 21.9003 },
+      { "id": "va", "name": "Valjevo", "lat": 44.2743, "lng": 19.8987 },
+      { "id": "pi", "name": "Pirot", "lat": 43.1531, "lng": 22.5861 },
+      { "id": "le", "name": "Leskovac", "lat": 42.9981, "lng": 21.9469 },
+      { "id": "bo", "name": "Bor", "lat": 44.0749, "lng": 22.0959 },
+      { "id": "ša", "name": "Šabac", "lat": 44.7467, "lng": 19.6908 },
+      { "id": "su", "name": "Subotica", "lat": 46.1005, "lng": 19.6656 },
+      { "id": "zr", "name": "Zrenjanin", "lat": 45.3814, "lng": 20.3861 },
+      { "id": "ča", "name": "Čačak", "lat": 43.8914, "lng": 20.3497 },
+      { "id": "ue", "name": "Užice", "lat": 43.8563, "lng": 19.8436 },
+      { "id": "np", "name": "Novi Pazar", "lat": 43.1407, "lng": 20.5182 },
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  },
+
+  {
+    "code": "BA",
+    "name": "Bosnia and Herzegovina",
+    "cities": [
+      { "id": "sa", "name": "Sarajevo", "lat": 43.8563, "lng": 18.4131 },
+      { "id": "bl", "name": "Banja Luka", "lat": 44.7722, "lng": 17.1910 },
+      { "id": "tz", "name": "Tuzla", "lat": 44.5384, "lng": 18.6671 },
+      { "id": "ze", "name": "Zenica", "lat": 44.2034, "lng": 17.9078 },
+      { "id": "mo", "name": "Mostar", "lat": 43.3438, "lng": 17.8078 },
+      { "id": "bi", "name": "Bihać", "lat": 44.8169, "lng": 15.8707 },
+      { "id": "br", "name": "Brčko", "lat": 44.8720, "lng": 18.8105 },
+      { "id": "pr", "name": "Prijedor", "lat": 44.9790, "lng": 16.7140 },
+      { "id": "tr", "name": "Trebinje", "lat": 42.7110, "lng": 18.3430 },
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  },
+
+  {
+    "code": "MK",
+    "name": "North Macedonia",
+    "cities": [
+      { "id": "sk", "name": "Skopje", "lat": 41.9973, "lng": 21.4280 },
+      { "id": "bi", "name": "Bitola", "lat": 41.0314, "lng": 21.3347 },
+      { "id": "ku", "name": "Kumanovo", "lat": 42.1356, "lng": 21.7181 },
+      { "id": "pr", "name": "Prilep", "lat": 41.3451, "lng": 21.5550 },
+      { "id": "te", "name": "Tetovo", "lat": 42.0106, "lng": 20.9714 },
+      { "id": "oh", "name": "Ohrid", "lat": 41.1231, "lng": 20.8016 },
+      { "id": "st", "name": "Strumica", "lat": 41.4378, "lng": 22.6427 },
+      { "id": "ve", "name": "Veles", "lat": 41.7153, "lng": 21.7754 },
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  },
+
+  {
+    "code": "ME",
+    "name": "Montenegro",
+    "cities": [
+      { "id": "pg", "name": "Podgorica", "lat": 42.4304, "lng": 19.2594 },
+      { "id": "nk", "name": "Nikšić", "lat": 42.7731, "lng": 18.9441 },
+      { "id": "pl", "name": "Pljevlja", "lat": 43.3564, "lng": 19.3587 },
+      { "id": "bd", "name": "Budva", "lat": 42.2864, "lng": 18.8403 },
+      { "id": "br", "name": "Bar", "lat": 42.1000, "lng": 19.1000 },
+      { "id": "hn", "name": "Herceg Novi", "lat": 42.4531, "lng": 18.5378 },
+      { "id": "kt", "name": "Kotor", "lat": 42.4247, "lng": 18.7712 },
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  },
+
+  {
+    "code": "AL",
+    "name": "Albania",
+    "cities": [
+      { "id": "ti", "name": "Tirana", "lat": 41.3275, "lng": 19.8187 },
+      { "id": "du", "name": "Durrës", "lat": 41.3231, "lng": 19.4414 },
+      { "id": "vl", "name": "Vlorë", "lat": 40.4666, "lng": 19.4914 },
+      { "id": "sh", "name": "Shkodër", "lat": 42.0683, "lng": 19.5126 },
+      { "id": "el", "name": "Elbasan", "lat": 41.1125, "lng": 20.0828 },
+      { "id": "fj", "name": "Fier", "lat": 40.7239, "lng": 19.5567 },
+      { "id": "ko", "name": "Korçë", "lat": 40.6186, "lng": 20.7808 },
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  },
+
+  {
+    "code": "EU",
+    "name": "European Union",
+    "cities": [
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  },
+
+  {
+    "code": "SI",
+    "name": "Slovenia",
+    "cities": [
+      { "id": "lj", "name": "Ljubljana", "lat": 46.0569, "lng": 14.5058 },
+      { "id": "mb", "name": "Maribor", "lat": 46.5547, "lng": 15.6459 },
+      { "id": "ce", "name": "Celje", "lat": 46.2397, "lng": 15.2677 },
+      { "id": "kr", "name": "Kranj", "lat": 46.2420, "lng": 14.3559 },
+      { "id": "ve", "name": "Velenje", "lat": 46.3592, "lng": 15.1107 },
+      { "id": "kp", "name": "Koper", "lat": 45.5481, "lng": 13.7302 },
+      { "id": "pt", "name": "Ptuj", "lat": 46.4199, "lng": 15.8697 },
+      { "id": "nm", "name": "Novo Mesto", "lat": 45.8034, "lng": 15.1689 },
+      { "id": "je", "name": "Jesenice", "lat": 46.4306, "lng": 14.0664 },
+      { "id": "tr", "name": "Trbovlje", "lat": 46.1550, "lng": 15.0536 },
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  },
+
+  {
+    "code": "HR",
+    "name": "Croatia",
+    "cities": [
+      { "id": "zg", "name": "Zagreb", "lat": 45.8150, "lng": 15.9819 },
+      { "id": "sp", "name": "Split", "lat": 43.5081, "lng": 16.4402 },
+      { "id": "ri", "name": "Rijeka", "lat": 45.3271, "lng": 14.4422 },
+      { "id": "os", "name": "Osijek", "lat": 45.5540, "lng": 18.6955 },
+      { "id": "zd", "name": "Zadar", "lat": 44.1194, "lng": 15.2314 },
+      { "id": "pu", "name": "Pula", "lat": 44.8666, "lng": 13.8496 },
+      { "id": "sl", "name": "Slavonski Brod", "lat": 45.1603, "lng": 18.0156 },
+      { "id": "ka", "name": "Karlovac", "lat": 45.4929, "lng": 15.5553 },
+      { "id": "si", "name": "Šibenik", "lat": 43.7350, "lng": 15.8896 },
+      { "id": "du", "name": "Dubrovnik", "lat": 42.6507, "lng": 18.0944 },
+      { "id": "va", "name": "Varaždin", "lat": 46.3057, "lng": 16.3366 },
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  },
+
+  {
+    "code": "DE",
+    "name": "Germany",
+    "cities": [
+      { "id": "berlin", "name": "Berlin", "lat": 52.5200, "lng": 13.4050 },
+      { "id": "hamburg", "name": "Hamburg", "lat": 53.5511, "lng": 9.9937 },
+      { "id": "munich", "name": "Munich", "lat": 48.1351, "lng": 11.5820 },
+      { "id": "cologne", "name": "Cologne", "lat": 50.9375, "lng": 6.9603 },
+      { "id": "frankfurt", "name": "Frankfurt", "lat": 50.1109, "lng": 8.6821 },
+      { "id": "stuttgart", "name": "Stuttgart", "lat": 48.7758, "lng": 9.1829 },
+      { "id": "dusseldorf", "name": "Düsseldorf", "lat": 51.2277, "lng": 6.7735 },
+      { "id": "dortmund", "name": "Dortmund", "lat": 51.5136, "lng": 7.4653 },
+      { "id": "essen", "name": "Essen", "lat": 51.4556, "lng": 7.0116 },
+      { "id": "leipzig", "name": "Leipzig", "lat": 51.3397, "lng": 12.3731 },
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  },
+
+  {
+    "code": "AT",
+    "name": "Austria",
+    "cities": [
+      { "id": "vi", "name": "Vienna", "lat": 48.2082, "lng": 16.3738 },
+      { "id": "gr", "name": "Graz", "lat": 47.0707, "lng": 15.4395 },
+      { "id": "li", "name": "Linz", "lat": 48.3069, "lng": 14.2858 },
+      { "id": "sa", "name": "Salzburg", "lat": 47.8095, "lng": 13.0550 },
+      { "id": "in", "name": "Innsbruck", "lat": 47.2692, "lng": 11.4041 },
+      { "id": "kl", "name": "Klagenfurt", "lat": 46.6247, "lng": 14.3053 },
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  },
+
+  {
+    "code": "CH",
+    "name": "Switzerland",
+    "cities": [
+      { "id": "zh", "name": "Zurich", "lat": 47.3769, "lng": 8.5417 },
+      { "id": "ge", "name": "Geneva", "lat": 46.2044, "lng": 6.1432 },
+      { "id": "ba", "name": "Basel", "lat": 47.5596, "lng": 7.5886 },
+      { "id": "be", "name": "Bern", "lat": 46.9480, "lng": 7.4474 },
+      { "id": "lu", "name": "Lucerne", "lat": 47.0502, "lng": 8.3093 },
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  },
+
+  {
+    "code": "NO",
+    "name": "Norway",
+    "cities": [
+      { "id": "os", "name": "Oslo", "lat": 59.9139, "lng": 10.7522 },
+      { "id": "be", "name": "Bergen", "lat": 60.3913, "lng": 5.3221 },
+      { "id": "tr", "name": "Trondheim", "lat": 63.4305, "lng": 10.3951 },
+      { "id": "st", "name": "Stavanger", "lat": 58.9690, "lng": 5.7331 },
+      { "id": "dr", "name": "Drammen", "lat": 59.7439, "lng": 10.2045 },
+      { "id": "any", "name": "Any city" }
+    ]
+  },
+
+  {
+    "code": "SE",
+    "name": "Sweden",
+    "cities": [
+      { "id": "st", "name": "Stockholm", "lat": 59.3293, "lng": 18.0686 },
+      { "id": "go", "name": "Gothenburg", "lat": 57.7089, "lng": 11.9746 },
+      { "id": "ma", "name": "Malmö", "lat": 55.6050, "lng": 13.0038 },
+      { "id": "up", "name": "Uppsala", "lat": 59.8586, "lng": 17.6389 },
+      { "id": "ve", "name": "Västerås", "lat": 59.6099, "lng": 16.5448 },
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  },
+
+  {
+    "code": "AU",
+    "name": "Australia",
+    "cities": [
+      { "id": "sy", "name": "Sydney", "lat": -33.8688, "lng": 151.2093 },
+      { "id": "me", "name": "Melbourne", "lat": -37.8136, "lng": 144.9631 },
+      { "id": "br", "name": "Brisbane", "lat": -27.4698, "lng": 153.0251 },
+      { "id": "pe", "name": "Perth", "lat": -31.9505, "lng": 115.8605 },
+      { "id": "ad", "name": "Adelaide", "lat": -34.9285, "lng": 138.6007 },
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  },
+
+  {
+    "code": "CA",
+    "name": "Canada",
+    "cities": [
+      { "id": "to", "name": "Toronto", "lat": 43.6532, "lng": -79.3832 },
+      { "id": "mo", "name": "Montreal", "lat": 45.5017, "lng": -73.5673 },
+      { "id": "va", "name": "Vancouver", "lat": 49.2827, "lng": -123.1207 },
+      { "id": "ca", "name": "Calgary", "lat": 51.0447, "lng": -114.0719 },
+      { "id": "ed", "name": "Edmonton", "lat": 53.5461, "lng": -113.4938 },
+      { "id": "ot", "name": "Ottawa", "lat": 45.4215, "lng": -75.6972 },
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  },
+
+  {
+    "code": "US",
+    "name": "United States",
+    "cities": [
+      { "id": "ny", "name": "New York", "lat": 40.7128, "lng": -74.0060 },
+      { "id": "la", "name": "Los Angeles", "lat": 34.0522, "lng": -118.2437 },
+      { "id": "ch", "name": "Chicago", "lat": 41.8781, "lng": -87.6298 },
+      { "id": "ho", "name": "Houston", "lat": 29.7604, "lng": -95.3698 },
+      { "id": "ph", "name": "Phoenix", "lat": 33.4484, "lng": -112.0740 },
+      { "id": "sa", "name": "San Antonio", "lat": 29.4241, "lng": -98.4936 },
+      { "id": "sd", "name": "San Diego", "lat": 32.7157, "lng": -117.1611 },
+      { "id": "da", "name": "Dallas", "lat": 32.7767, "lng": -96.7970 },
+      { "id": "sj", "name": "San Jose", "lat": 37.3382, "lng": -121.8863 },
+      { "id": "any", "name": "Any city", "lat": null, "lng": null }
+    ]
+  }
+
+]

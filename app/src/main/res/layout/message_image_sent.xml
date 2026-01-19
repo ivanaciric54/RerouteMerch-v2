@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="right"
+    android:padding="6dp">
+
+    <FrameLayout
+        android:layout_gravity="center"
+        android:layout_width="220dp"
+        android:layout_height="220dp"
+        android:background="@drawable/message_sent"
+        android:padding="6dp">
+
+        <!-- slika -->
+        <ImageView
+            android:layout_gravity="center"
+            android:id="@+id/message_sent_image"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:scaleType="centerCrop"
+            android:clipToOutline="true"
+            android:background="@drawable/baseline_image_24"/>
+
+        <TextView
+            android:id="@+id/chat_image_status"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:text="Failed"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:background="#80000000"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+</LinearLayout>
